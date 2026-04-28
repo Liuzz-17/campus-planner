@@ -1,0 +1,394 @@
+{
+  "courses": [
+    {
+      "id": "eab0fe28",
+      "name": "高等数学 下",
+      "code": "",
+      "instructor": "",
+      "color": "#E86A33",
+      "chapters": [
+        {
+          "id": "4b88a201",
+          "title": "第10章 无穷序列与级数",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "ed1d3eaf",
+          "title": "10.1 序列",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "21b34f99",
+          "title": "10.2 无穷级数",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "bee434ca",
+          "title": "10.3 积分判别法",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "6a7533d6",
+          "title": "10.4 比较判别法",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "539d48de",
+          "title": "10.5 绝对收敛；比值判别法与根值判别法",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "af342c43",
+          "title": "10.6 交错级数与条件收敛",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "8ce355da",
+          "title": "10.7 幂级数",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "83b2badf",
+          "title": "10.8 泰勒级数与麦克劳林级数",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "8de5fe54",
+          "title": "10.9 泰勒级数的收敛性",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "bded4e01",
+          "title": "10.10 二项式级数与泰勒级数的应用",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "3c5120d4",
+          "title": "第11章 参数方程与极坐标",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "92b0a7f0",
+          "title": "11.1 平面曲线的参数化",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "56959bad",
+          "title": "11.2 参数曲线的微积分",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "f5414378",
+          "title": "11.3 极坐标",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "f0eb22b8",
+          "title": "11.4 极坐标方程的作图",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "8496ffb8",
+          "title": "11.5 极坐标下的面积与弧长",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "9ab54a68",
+          "title": "11.6 圆锥曲线",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "c7646d60",
+          "title": "11.7 极坐标下的圆锥曲线",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "0874da7e",
+          "title": "第12章 向量与空间几何",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "8fb266ad",
+          "title": "12.1 三维坐标系",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "90e2bc31",
+          "title": "12.2 向量",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "95f3cbd0",
+          "title": "12.3 点积",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "dcfe0a42",
+          "title": "12.4 叉积",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "2098336a",
+          "title": "12.5 空间中的直线与平面",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "be64f67f",
+          "title": "12.6 柱面与二次曲面",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "ad747262",
+          "title": "第13章 向量值函数与空间运动",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "e3f24753",
+          "title": "13.1 空间曲线及其切线",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "e9d6adb9",
+          "title": "13.2 向量函数的积分；抛体运动",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "2631a3ea",
+          "title": "13.3 空间曲线的弧长",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "1830926f",
+          "title": "13.4 曲线的曲率与法向量",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "c10a045f",
+          "title": "13.5 加速度的切向分量与法向分量",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "fcb23b5c",
+          "title": "13.6 极坐标下的速度与加速度",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "507eb2a0",
+          "title": "第14章 偏导数",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "37fb4610",
+          "title": "14.1 多元函数",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "db87e63f",
+          "title": "14.2 高维空间中的极限与连续性",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "b0639b96",
+          "title": "14.3 偏导数",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "86ec46e0",
+          "title": "14.4 链式法则",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "6f92e4f4",
+          "title": "14.5 方向导数与梯度向量",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "cd6eda6f",
+          "title": "14.6 切平面与微分",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "110d0f3a",
+          "title": "14.7 极值与鞍点",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "1608025d",
+          "title": "14.8 拉格朗日乘数法",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "b84b388e",
+          "title": "14.9 二元函数的泰勒公式",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "cb7d7bc4",
+          "title": "14.10 约束变量的偏导数",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "08002f01",
+          "title": "第15章 多重积分",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "ca7cc27f",
+          "title": "15.1 矩形区域上的二重积分与累次积分",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "c9ab6b27",
+          "title": "15.2 一般区域上的二重积分",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "abbc13a9",
+          "title": "15.3 用二重积分求面积",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "cf4ca726",
+          "title": "15.4 极坐标形式的二重积分",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "18dd8909",
+          "title": "15.5 直角坐标下的三重积分",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "bea7c4b5",
+          "title": "15.6 质心与质量",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "e85fb80a",
+          "title": "15.7 柱面坐标与球面坐标下的三重积分",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "beeb408f",
+          "title": "15.8 多重积分中的换元法",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "48b49ee2",
+          "title": "第16章 积分与向量场",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "ad07a49d",
+          "title": "16.1 线积分",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "e8bac12a",
+          "title": "16.2 向量场与线积分：功、环量与通量",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "40583904",
+          "title": "16.3 路径独立性、保守场与势函数",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "53e63732",
+          "title": "16.4 平面上的格林定理",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "a9381ce5",
+          "title": "16.5 曲面与面积",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "d4bc0e96",
+          "title": "16.6 曲面积分",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "0d6504e4",
+          "title": "16.7 斯托克斯定理",
+          "completed": false,
+          "notes": ""
+        },
+        {
+          "id": "df2a3186",
+          "title": "16.8 散度定理与统一理论",
+          "completed": false,
+          "notes": ""
+        }
+      ],
+      "created_at": "2026-04-28T20:35:55"
+    }
+  ],
+  "milestones": [],
+  "goals": [],
+  "tasks": [],
+  "focus_sessions": [],
+  "habits": [],
+  "daily_logs": [],
+  "review_notes": [],
+  "knowledge_snippets": []
+}
